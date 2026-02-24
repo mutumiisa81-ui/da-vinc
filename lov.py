@@ -1,0 +1,12 @@
+A clean receipt/calculator aesthetic fits perfectly here. I'll use a terminal-inspired dark design with green accents, displaying the change breakdown like a printed receipt.
+
+ {\\n  return (\\n    \\n      {/* Scanline overlay */}\\n      \\n        \\n      \\n\\n      {/* Ambient glow */}\\n      \\n\\n      \\n    \\n  );\\n};\\n\\nexport default Index;\\n\"}">
+
+\\n      {/* Header */}\\n      \\n        \\n          Optimal Change Calculator\\n        \\n        \\n          Change Machine\\n        \\n      \\n\\n      {/* Receipt card */}\\n      \\n        {/* Top section */}\\n        \\n          \\n            \\n              Item Price\\n            \\n            \\n              {price.toLocaleString()} KSh\\n            \\n          \\n\\n          \\n            \\n              Cash Tendered\\n            \\n            \\n              {payment.toLocaleString()} KSh\\n            \\n          \\n        \\n\\n        {/* Change summary */}\\n        \\n        \\n          \\n            Change Due\\n          \\n          \\n            {change.toLocaleString()} KSh\\n          \\n          \\n            The price of your item is {price.toLocaleString()} shillings, and your change is {change.toLocaleString()} shillings.\\n          \\n        \\n\\n        {/* Coin breakdown */}\\n        \\n        \\n          \\n            Here's the change that uses the fewest coins:\\n          \\n\\n          {coins.map(({ label, value }) => (\\n            \\n              \\n                {label}\\n              \\n              \\n                {value}\\n              \\n            \\n          ))}\\n        \\n\\n        {/* Footer */}\\n        \\n        \\n          \\n            Total coins used\\n          \\n          \\n            {totalCoins} coin{totalCoins !== 1 ? \\\"s\\\" : \\\"\\\"}\\n          \\n        \\n      \\n\\n      {/* Footer note */}\\n      \\n        PAYMENT: {payment.toLocaleString()} KSh · GREEDY ALGORITHM · FEWEST COINS\\n      \\n    \\n  );\\n}\\n\"}">
+
+Done! The change calculator is live with a terminal-receipt aesthetic. The logic uses only `+ - % *` and `Math.trunc` (integer division equivalent), with `coin100`, `coin200`, `coin500`, and `coin1000` variables holding the greedy breakdown of 3300 KSh change from a 6700 KSh purchase.
+
+Verify the output is correct
+Make the price interactive
+Animate coin dispensing
+Show two examples side by side
